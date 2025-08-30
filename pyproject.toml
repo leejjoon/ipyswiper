@@ -13,7 +13,7 @@ readme = "README.md"
 dependencies = [
     "ipython>=7.0.0",
     "jupyter>=1.0.0",
-    "jinja2>=3.0.0"
+    "ipywidgets>=7.0.0"
 ]
 
 [project.optional-dependencies]

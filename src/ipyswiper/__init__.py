@@ -1,3 +1,16 @@
-from .swiper import IpySwiper, create_swiper
+from .ipyswiper import Swiper
+from ._version import __version__
 
-__all__ = ["IpySwiper", "create_swiper"]
+def _jupyter_labextension_paths():
+    return [{
+        "src": "labextension",
+        "dest": "ipyswiper"
+    }]
+
+def _jupyter_nbextension_paths():
+    return [{
+        'section': 'notebook',
+        'src': 'static',
+        'dest': 'ipyswiper',
+        'require': 'ipyswiper/extension'
+    }]
